@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Biến môi trường
+.env    
+.env.*
+!.env.example
+
+# Log & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Tài liệu nội bộ
+docs/
